@@ -1,4 +1,4 @@
-#### ApplyComponentStrategy
+### ApplyComponentStrategy
 The input dataset is assumed to contain information for all the members of a population. The structure is as follows:
 
   - If the input is individual level data, each row is referred to a unit of observation; variables are
@@ -11,5 +11,5 @@ The input dataset is assumed to contain information for all the members of a pop
     - The number of persons having the corresponding combination of algorithms and of strata
 
 
-#### CreateFigureComponentStrategy
+### CreateFigureComponentStrategy
 The input dataset is the final output dataset of the other function. The output dataset can change if strata is present in the parameters.  
