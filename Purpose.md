@@ -7,7 +7,7 @@ There are two functions for this purpose:
     -	a dataset where the overlap of selected pairs of algorithms is computed
 
 
-The input and output datasets may be either at individual level, or datasets of counts.
+   The input and output datasets may be either at individual level, or datasets of counts.
 
 
 2. **CreateFigureComponentStrategy** takes as input the final dataset of the previous function, and it produces a graph that allows exploring the impact of the overlap
