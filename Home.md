@@ -2,11 +2,11 @@
 
 
 * [Context](https://github.com/ARS-toscana/ApplyComponentStrategy/wiki/Context)
-* Purpose
-* Structure of input data
-* Main parameters
-* Action
-* Structure of output
-* Example
+* [Purpose](https://github.com/ARS-toscana/ApplyComponentStrategy/wiki/Purpose)
+* [Structure of input data] (https://github.com/ARS-toscana/ApplyComponentStrategy/wiki/Structure-of-input-data)
+* [Main parameters] (https://github.com/ARS-toscana/ApplyComponentStrategy/wiki/Main-parameters)
+* [Action] (https://github.com/ARS-toscana/ApplyComponentStrategy/wiki/Action)
+* [Structure of output] (https://github.com/ARS-toscana/ApplyComponentStrategy/wiki/Structure-of-output)
+* [Example] (https://github.com/ARS-toscana/ApplyComponentStrategy/wiki/Example)
 
 
