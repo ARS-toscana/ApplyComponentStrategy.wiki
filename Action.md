@@ -1,7 +1,7 @@
-  - Check that the assumptions of the parameters are correct (eg that all required parameters are included, that their assignment is coherent, etc), otherwise throw a error
-  - Create as many variables as the number of composites, and each such variable is 1 if either of the algorithms associated to the pair is 1
-  - If -intermediate_output-=T save the resulting dataset as -intermediate_output_name-
-  - Aggregate the dataset by the list of algorithms (both components and composites) and possibly by strata, by counting the rows (if individual=T) or summing –count_var- (otherwise)
+ 1.  Check that the assumptions of the parameters are correct (eg that all required parameters are included, that their assignment is coherent, etc), otherwise throw a error
+ 2. Create as many variables as the number of composites, and each such variable is 1 if either of the algorithms associated to the pair is 1
+ 3. If -intermediate_output-=T save the resulting dataset as -intermediate_output_name-
+ 4. Aggregate the dataset by the list of algorithms (both components and composites) and possibly by strata, by counting the rows (if individual=T) or summing –count_var- (otherwise)
   - For each algorithm generate one row (per strata, if any)
     - For each component algorithm a variable nameN_ containing the number of individuals in the algorithms
     - For each composite algorithm
@@ -10,6 +10,6 @@
       - A variable nameN_11 containing the number of individuals both in algorithm A and B
       - A variable nameN_01 containing the number of individuals in the algorithm B but not in A
     - In both cases, a variable nameN_pop containing the number of the individuals in the population (in the stratum, if any)
-  - Compute proportions of all the nameN over nameN_pop, scaled by K
-  - If figure=T, also the function CreateFigureComponentStrategy will be activate. It will generate a bar graph figure as in the example
-  - Return the dataset
+5. Compute proportions of all the nameN over nameN_pop, scaled by K
+6. If figure=T, also the function CreateFigureComponentStrategy will be activate. It will generate a bar graph figure as in the example
+7. Return the dataset
