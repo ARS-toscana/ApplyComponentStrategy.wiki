@@ -10,23 +10,6 @@
 
 
 
-
-
-#### CreateFigureComponentStrategy 
- 
-  - dataset: name of dataset 
-  - numcomponents: number of components
-  - namevar_10 (str): proportion of individuals in the algorithm A but not in B, scaled by K.
-  - namevar_11 (str): proportion of individuals both in the algorithm A and B, scaled by K.
-  - namevar_01 (str): proportion of individuals in the algorithm B but not in A, scaled by K.
-  - namevar_ (str): proportion of individuals in the population, scaled by K.
-  - namevar_TRUE (str, optional, default=NULL): variable containing the proportion of persons (scaled by K) expected to be observed with the study variable of interest
-  - namevar_strata (vector of str, optional, default=NULL): vector of the names of the variables containing covariates or strata.
-  - namevar_labels (str): variable containing labels.
-  - K (int, default=100): scale of the proportions.
-  - figure_name (str, default="figure"): namefile assigned to the figure. Path is included in the name, if any. The figure is saved in ".pdf".
-
-
 - ## Action
 
   - Check that the assumptions of the parameters are correct (eg that all required parameters are included, that their assignment is coherent, etc), otherwise throw a error
