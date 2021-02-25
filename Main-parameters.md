@@ -19,7 +19,8 @@
   - **namevar_TRUE**: (str, optional, default=NULL) Variable containing the proportion of persons (scaled by K) expected to be observed with the study variable of interest
   - **namevar_strata (vector of str, optional, default=NULL)**: vector of the names of the variables containing covariates or strata.
   - **namevar_labels (str)**: variable containing labels.
-  - **figure_name (str, default="figure")**: namefile assigned to the figure. Path is included in the name,if any. The figure is saved in ".pdf".
+  - **dirfigure (str)**: directory where figure is saved.
+  - **figure_name (str, default="figure")**: namefile assigned to the figure. Path is NOT included in the name,if any. The figure is saved in ".pdf".
 
 
 ### CreateFigureComponentStrategy 
@@ -34,4 +35,5 @@
   - **namevar_strata (vector of str, optional, default=NULL)**: vector of the names of the variables containing covariates or strata.
   - **namevar_labels (str)**: variable containing labels.
   - **K (int, default=100)**: scale of the proportions.
-  - **figure_name (str, default="figure")**: namefile assigned to the figure. Path is included in the name, if any. The figure is saved in ".pdf".
+  - **dirfigure (str)**: directory where figure is saved.
+  - **figure_name (str, default="figure")**: namefile assigned to the figure. Path is NOT included in the name, if any. The figure is saved in ".pdf".
