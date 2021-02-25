@@ -3,15 +3,4 @@
 # ApplyComponentStrategy
 
 
- 
-
- 
-
-
- 
-- ## 
-
-
-- ## Example
-
 
