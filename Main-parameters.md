@@ -5,7 +5,8 @@
   - **intermediate_output_name (str, only if intermediate_output=T, default=intermediate_output_dataset)**: if intermediate_output=T this is the name assigned to the intermediate dataset
   - **components (list of str)**: list of the names of the binary variables associated to the components
   - **composites (list of pairs of integers)**: each pair is associated to a composite algorithm; it contains the numbering in the two algorithms that form the component; the numbering refers to the order in the list –components-, or to the order of this list itself, but in the latter case the numbering starts from the number of components; e.g is there are 4 components, the numbering of this list starts with 5; no composite can be composed by algorithms associated with a numbering higher than the composite itself: i.e. the composite 8 can only be associated to a pair of integers smaller than 8
-  - **labels_of_components (list of str, optional)**: this list must have the same length as –components-; each string is the label of the corresponding component
+  - **labels_of_components (list of str, optional, default=components)**: this list must have the same length as –components-; each string is the label of the corresponding component
+  - ** labels_of_composites (list of str, optional, default=composites)**: this list must have the same length as -composites-; each string is the label of the corresponding component.
   - **expected_number (str, optional)**: variable containing the number of persons expected to be observed with the study variable of interest (in the corresponding stratum, if any)
   - **count_var (str, only if individual=F)**: name of the variable containing the counts
   - **strata (list of str, optional)**: list of the names of the variables containing covariates or strata
