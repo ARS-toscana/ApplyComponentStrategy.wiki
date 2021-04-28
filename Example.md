@@ -7,10 +7,31 @@ The function receives as input a dataset containing information about the number
 
 ## Input:
 
-The function requires as input a the table in wich each row corresponds to one or more "sets of the algorithms". 
+The function requires as input a the table in wich each row corresponds to one individual, or a table in wich each row corresponds to one or more "sets of the algorithms". 
 
 An example is provided:
 
+### Individual Level
+| Narrow, meaning H | Narrow, meaning P | Possible, meaning H | 
+|-------------------|-------------------|---------------------|
+| 0                 | 0                 | 0                   | 
+| 1                 | 0                 | 0                   | 
+| 1                 | 0                 | 0                   | 
+| 1                 | 0                 | 0                   | 
+| 1                 | 0                 | 0                   |
+| 1                 | 1                 | 0                   | 
+| 0                 | 1                 | 0                   | 
+| 1                 | 1                 | 0                   | 
+| 1                 | 1                 | 0                   | 
+| 1                 | 1                 | 0                   |
+| 0                 | 1                 | 1                   | 
+| 1                 | 1                 | 1                   |
+| 1                 | 1                 | 1                   | 
+| 1                 | 1                 | 1                   |
+
+In an individual-level dataset the value **1** is placed at the algorithm(s) that identified the subject as positive.
+
+### Non-individual Level
 | Narrow, meaning H | Narrow, meaning P | Possible, meaning H | Person |
 |-------------------|-------------------|---------------------|--------|
 | 0                 | 0                 | 0                   | 1500   |
@@ -22,7 +43,11 @@ An example is provided:
 | 0                 | 1                 | 1                   | 120    |
 | 1                 | 1                 | 1                   | 132    |
 
-The second row has the value 1 only under the column **Narrow, meaning H**, so the value **133**, that is present in column persons, corresponds to the number of individuals classified as positive ONLY by the algorithm **Narrow, meaning H**. The third row corresponds instead to the individuals detected by the intersection **Narrow, meaning H** and **Narrow, meaning P**, and so on.
+
+In an non-individual-level dataset the the algorithms and all the possible intersections between them are represented. Let's proceed by example:
+
+
+The second row has the value **1** placed only at **Narrow, meaning H**, so the value **133**, that is present in column persons, corresponds to the number of individuals classified as positive ONLY by the algorithm **Narrow, meaning H**. **137** in the third line corresponds instead to individuals detected ONLY by **Narrow, meaning P** . The fourth row corresponds to the individuals detected by the intersection **Narrow, meaning H** and **Narrow, meaning P**, and so on.
 
 It might be useful to see the data represented in a Venn diagram, as in the following figure:
 
