@@ -63,7 +63,7 @@ Continuing our example, we can define the three main parameters in this form:
 
 The funtion will return the following figure:
 
-<img src="https://github.com/ARS-toscana/ApplyComponentStrategy/blob/composites_to_be_compared/Apply_example/g_figure/Example_figure.pdf" width="500" height="500">
+<img src="https://github.com/ARS-toscana/ApplyComponentStrategy/blob/composites_to_be_compared/Apply_example/g_figure/figure.PNG" width="1000" height="500">
 
 and to complete the analysis, the following table will also be provided:
 
