@@ -8,3 +8,7 @@
 | 1                 | 0                 | 1                   | 124    |
 | 0                 | 1                 | 1                   | 120    |
 | 1                 | 1                 | 1                   | 132    |
+
+
+
+<img src="https://github.com/ARS-toscana/ApplyComponentStrategy/blob/composites_to_be_compared/Apply_example/venn_diagramm.png" width="600" height="600">
