@@ -7,7 +7,7 @@ The function receives as input a dataset containing information about the number
 
 ## Input:
 
-The function requires as inpout a the table in wich each row corresponds to the numerosity of one or more "sets of the algorithms". 
+The function requires as input a the table in wich each row corresponds to one or more "sets of the algorithms". 
 
 An example is provided:
 
