@@ -46,3 +46,31 @@ If for example we define the list (**Narrow, meaning H**,  **Narrow, meaning P**
 If for example we define the list (**Narrow, meaning H**,  **Narrow, meaning P** ) as composite_to_be_compared, a new algorithm will be created and it will be considered similar to a component, that could be named "All Narrow".
 
 
+***
+
+## Output:
+
+The function returns as output a new table showing the component analysis, and a figure is provided to aid interpretation. 
+
+Continuing our example, we can define the three main parameters in this form:
+
+*  Component: **Narrow, meaning H**,  **Narrow, meaning P**,  **Possible, meaning H**
+
+* composite_to_be_compared: **All Narrow**, composed by "Narrow, meaning H" and  "Narrow, meaning P"
+
+* composite : **All Narrow vs Possible, meaning H**
+
+
+The funtion will return the following figure:
+
+<img src="https://github.com/ARS-toscana/ApplyComponentStrategy/blob/composites_to_be_compared/Apply_example/g_figure/Example_figure.pdf" width="500" height="500">
+
+and to complete the analysis, the following table will also be provided:
+
+| ord_alg                              | N_00 | N_  | N_pop | N_01 | N_10 | N_11 | ord_algA | ord_algB | PROP_ | PROP_10 | PROP_11 | PROP_01 |
+|--------------------------------------|------|-----|-------|------|------|------|----------|----------|-------|---------|---------|---------|
+| 1: Narrow, meaning H                 | 1881 | 500 | 2381  | 0    | 0    | 0    | -        | -        | 21,00 | 0       | 0       | 0       |
+| 2: Narrow, meaning P                 | 1881 | 500 | 2381  | 0    | 0    | 0    | -        | -        | 21,00 | 0       | 0       | 0       |
+| 3: Possible, meaning H               | 1881 | 500 | 2381  | 0    | 0    | 0    | -        | -        | 21,00 | 0       | 0       | 0       |
+| 4: All Narrow                        | 1637 | 744 | 2381  | 0    | 0    | 0    | -        | -        | 31,25 | 0       | 0       | 0       |
+| 5: All Narrow VS Possible, meaning H | 1500 | 881 | 2381  | 137  | 381  | 363  | 4        | 3        | 37,00 | 16      | 15      | 6       |
