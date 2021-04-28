@@ -1,4 +1,4 @@
-In this section an example of the use of "applycomponentstrategy" is proposed. 
+In this section an example of the use of "ApplyComponentStrategy" is proposed. 
 
 The function receives as input a dataset containing information about the number of positives that have been detected by different algorithms and returns as output a component analysis.
 
