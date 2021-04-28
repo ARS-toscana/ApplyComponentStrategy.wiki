@@ -28,6 +28,7 @@ An example is provided:
 | 1                 | 1                 | 1                   |
 | 1                 | 1                 | 1                   | 
 | 1                 | 1                 | 1                   |
+| ...               |                   |                     |
 
 In an individual-level dataset the value **1** is placed at the algorithm(s) that identified the subject as positive.
 
