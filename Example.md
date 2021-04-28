@@ -22,9 +22,7 @@ An example is provided:
 | 0                 | 1                 | 1                   | 120    |
 | 1                 | 1                 | 1                   | 132    |
 
-The second row has the value 1 only under the column **Narrow, meaning H**, so the value **133**, that is present in column persons, corresponds to the number of individuals classified as positive ONLY by the algorithm **Narrow, meaning H**.
-
-The third row corresponds instead to the individuals detected by the intersection **Narrow, meaning H** and **Narrow, meaning P**, and so on.
+The second row has the value 1 only under the column **Narrow, meaning H**, so the value **133**, that is present in column persons, corresponds to the number of individuals classified as positive ONLY by the algorithm **Narrow, meaning H**. The third row corresponds instead to the individuals detected by the intersection **Narrow, meaning H** and **Narrow, meaning P**, and so on.
 
 It might be useful to see the data represented in a Venn diagram, as in the following figure:
 
