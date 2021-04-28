@@ -6,8 +6,7 @@ The function receives as input a dataset containing information about the number
 ***
 
 ## Input:
-
-The function requires as input a the table in wich each row corresponds to one individual, or a table in wich each row corresponds to one or more "sets of the algorithms". 
+As reported in [Structure of input data](https://github.com/ARS-toscana/ApplyComponentStrategy/wiki/Structure-of-input-data), the inputs can be different. The function can be powered by the table in wich each row corresponds to one individual, or by a table in wich each row corresponds to one or more "sets of the algorithms". 
 
 An example is provided:
 
@@ -30,7 +29,7 @@ An example is provided:
 | 1                 | 1                 | 1                   |
 | ...               |                   |                     |
 
-In an individual-level dataset the value **1** is placed at the algorithm(s) that identified the subject as positive.
+In an individual-level input dataset the value **1** is placed at the algorithm(s) that has identified the subject as positive.
 
 ### Non-individual Level
 | Narrow, meaning H | Narrow, meaning P | Possible, meaning H | Person |
@@ -45,7 +44,7 @@ In an individual-level dataset the value **1** is placed at the algorithm(s) tha
 | 1                 | 1                 | 1                   | 132    |
 
 
-In an non-individual-level dataset the the algorithms and all the possible intersections between them are represented. Let's proceed by example:
+In an non-individual-level input dataset the algorithms and all the possible intersections between them are represented. Let's proceed by example:
 
 
 The second row has the value **1** placed only at **Narrow, meaning H**, so the value **133**, that is present in column persons, corresponds to the number of individuals classified as positive ONLY by the algorithm **Narrow, meaning H**. **137** in the third line corresponds instead to individuals detected ONLY by **Narrow, meaning P** . The fourth row corresponds to the individuals detected by the intersection **Narrow, meaning H** and **Narrow, meaning P**, and so on.
