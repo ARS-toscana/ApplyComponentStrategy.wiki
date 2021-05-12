@@ -1,6 +1,6 @@
 In this section an example of the use of **ApplyComponentStrategy** function is proposed. 
 
-The function receives as input a dataset containing information about the number of positives that have been detected by different algorithms and returns as output a component analysis.
+The function receives as input a dataset containing information about the number of positives that have been detected by different algorithms and returns as output the component analysis.
 
 
 ***
