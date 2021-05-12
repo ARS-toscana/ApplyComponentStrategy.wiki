@@ -5,8 +5,8 @@
   - **intermediate_output_name (str, only if intermediate_output=T, default=intermediate_output_dataset)**: if intermediate_output=T this is the name assigned to the intermediate dataset
   - **components (list of str, default=NULL)**: list of the names of the binary variables associated to the components
   - **composites (list of pairs of integers, default=NULL)**: each pair is associated to a composite algorithm; it contains the numbering in the two algorithms that form the component; the numbering refers to the order in the list –components-, or to the order of this list itself, but in the latter case the numbering starts from the number of components; e.g is there are 4 components, the numbering of this list starts with 5; no composite can be composed by algorithms associated with a numbering higher than the composite itself: i.e. the composite 8 can only be associated to a pair of integers smaller than 8
-- **composites_to_be_compared (list of integers, default=NULL)**: Each list is associated to a composite algorithm, the integers refer to the components, therefore the integers must be <= the number of components
-- **labels_of_composites_to_be_compared (list of str, optional, default=components)**: This list must have the same length as -composites_to_be_compared-; each string is the label of the corresponding composite.
+  - **composites_to_be_compared (list of integers, default=NULL)**: Each list is associated to a composite algorithm, the integers refer to the components, therefore the integers must be <= the number of components
+  - **labels_of_composites_to_be_compared (list of str, optional, default=components)**: This list must have the same length as -composites_to_be_compared-; each string is the label of the corresponding composite.
 
   - **labels_of_components (list of str, optional, default=components)**: this list must have the same length as –components-; each string is the label of the corresponding component
   - ** labels_of_composites (list of str, optional, default=composites)**: this list must have the same length as -composites-; each string is the label of the corresponding component.
