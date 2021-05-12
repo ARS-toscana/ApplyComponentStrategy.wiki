@@ -6,11 +6,11 @@ The function receives as input a dataset containing information about the number
 ***
 
 ## Input:
-As reported in [Structure of input data](https://github.com/ARS-toscana/ApplyComponentStrategy/wiki/Structure-of-input-data), the inputs can be different. The function can be powered by the table in wich each row corresponds to one individual, or by a table in wich each row corresponds to one or more "sets of the algorithms". 
+As reported in [Structure of input data](https://github.com/ARS-toscana/ApplyComponentStrategy/wiki/Structure-of-input-data), the inputs can be different. The function can be powered by a table in wich each row corresponds to one individual, or by a table in wich each row corresponds to one or more "sets of the algorithms". 
 
 An example is provided:
 
-### Individual Level
+### Individual Level Input
 | Narrow, meaning H | Narrow, meaning P | Possible, meaning H | 
 |-------------------|-------------------|---------------------|
 | 0                 | 0                 | 0                   | 
@@ -31,7 +31,7 @@ An example is provided:
 
 In an individual-level input dataset the value **1** is placed at the algorithm(s) that has identified the subject as positive.
 
-### Non-individual Level
+### Non-individual Level Input
 | Narrow, meaning H | Narrow, meaning P | Possible, meaning H | Person |
 |-------------------|-------------------|---------------------|--------|
 | 0                 | 0                 | 0                   | 1500   |
