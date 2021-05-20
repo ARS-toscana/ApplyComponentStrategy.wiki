@@ -64,10 +64,10 @@ Therefore algorithm **emergency_room_diagnosis** is decomposed into 4 different 
 The function requires 3 main parameters: **Component**, **composite_to_be_created**, and **pairs_to_be_compared**.
 * The **Component** are the starting algorithms, so in the example they would be: **emergency_room_diagnosis**, **hospitalisation_primary** and **hospitalisation_secondary**. 
 
-* The **composite_to_be_created**, on the other hand, are algorithms that are considered together, but of which the function does not return a component analysis. 
+* The **composite_to_be_created** are instead algorithms that are considered together, but of which the function does not return a component analysis. 
 If for example we define the list (**hospitalisation_primary**, **hospitalisation_secondary** ) as composite_to_be_compared, a new algorithm will be created and it will be considered similar to a component, that could be named "All hospitalisation".
 
-* The **pairs_to_be_compared** are instead pairs of algorithms that we want to compare. 
+* The **pairs_to_be_compared**, on the other hand, are pairs of algorithms that we want to compare. 
 If for example we define the list (**hospitalisation_primary**, **hospitalisation_secondary**) as composite, the function would return the component analysis, returning the number and the proportion of individuals that are detected in **hospitalisation_primary**, in **hospitalisation_secondary** and in both algorithm. 
 
 
