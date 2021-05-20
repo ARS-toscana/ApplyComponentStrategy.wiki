@@ -107,6 +107,6 @@ Where:
 * **ord_alg** correspond to the order of the algorithm 
 <br>
 Subscripts have the following meaning:
-* **_00**: not detected as positive by any algorithm
-* **_10**: detected by the right-hand component
-* **_01**: detected by the left-hand component
+* * **_00**: not detected as positive by any algorithm
+* * **_10**: detected by the right-hand component
+* * **_01**: detected by the left-hand component
