@@ -54,21 +54,23 @@ It might be useful to see the data represented in a Venn diagram, as in the foll
 <img src="https://github.com/ARS-toscana/ApplyComponentStrategy/blob/composites_to_be_compared/Apply_example/venn_diagramm2.png" width="500" height="500">
 
 
-Therefore algorithm **Narrow, meaning H** is decomposed into 4 different rows of the dataset, and the total number of persons detected by **Narrow, meaning H** will be equal to:
-133 + 111 + 124 + 132.
+Therefore algorithm **emergency_room_diagnosis** is decomposed into 4 different rows of the dataset, and the total number of persons detected by **emergency_room_diagnosis** will be equal to:
+245 + 78 + 25 + 32.
 
 ***
 
-## Component, composite, and composite to be compared:
+## Component, composite to be created and pairs to be compared:
 
-The function requires 3 main parameters: **Component**, **composite**, and **composite_to_be_compared**.
-* The **Component** , are the starting algorithms, so in the example they would be : **Narrow, meaning H**, **Narrow, meaning P** and **Possible, meaning H**. 
+The function requires 3 main parameters: **Component**, **composite_to_be_created**, and **pairs_to_be_compared**.
+* The **Component** are the starting algorithms, so in the example they would be: **emergency_room_diagnosis**, **hospitalisation_primary** and **hospitalisation_secondary**. 
 
-* The **composite** are instead pairs of algorithms that we want to compare. 
-If for example we define the list (**Narrow, meaning H**,  **Narrow, meaning P** ) as composite, the function would return the component analysis, returning the number and the proportion of individuals that are detected in **Narrow, meaning H**, in **Narrow, meaning P** and in their intersection. 
+* The **composite_to_be_created**, on the other hand, are algorithms that are considered together, but of which the function does not return a component analysis. 
+If for example we define the list (**hospitalisation_primary**, **hospitalisation_secondary** ) as composite_to_be_compared, a new algorithm will be created and it will be considered similar to a component, that could be named "All hospitalisation".
 
-* The  **composite_to_be_compared**, on the other hand, are algorithms that are considered together, but of which the function does not return a component analysis. 
-If for example we define the list (**Narrow, meaning H**,  **Narrow, meaning P** ) as composite_to_be_compared, a new algorithm will be created and it will be considered similar to a component, that could be named "All Narrow".
+* The **pairs_to_be_compared** are instead pairs of algorithms that we want to compare. 
+If for example we define the list (**hospitalisation_primary**, **hospitalisation_secondary**) as composite, the function would return the component analysis, returning the number and the proportion of individuals that are detected in **hospitalisation_primary**, in **hospitalisation_secondary** and in both algorithm. 
+
+
 
 
 ***
@@ -79,26 +81,28 @@ The function returns as output a new table showing the component analysis, and a
 
 Continuing our example, we can define the three main parameters in this form:
 
-*  Component: **Narrow, meaning H**,  **Narrow, meaning P**,  **Possible, meaning H**
+*  Component: **emergency_room_diagnosis**, **hospitalisation_primary** and **hospitalisation_secondary**.
 
-* composite_to_be_compared: **All Narrow**, composed by "Narrow, meaning H" and  "Narrow, meaning P"
+* composite_to_be_created: "**H, all**", composed by both hospitalisation_primary and hospitalisation_secondary.
+                                   
 
-* composite : **All Narrow vs Possible, meaning H**
+* pairs_to_be_compared: "**ER  vs H All**", where emergency_room_diagnosis are compared with all the hospitalisation ("H, all") and "**H primary vs H secondary**", where hospitalisation_primary is compared with hospitalisation_secondary.
 
 
 The funtion will return the following figure:
 
-<img src="https://github.com/ARS-toscana/ApplyComponentStrategy/blob/composites_to_be_compared/Apply_example/g_figure/figure.PNG" width="1000" height="500">
+<img src="https://github.com/ARS-toscana/ApplyComponentStrategy/blob/composites_to_be_compared/Apply_example/g_figure/figure1.PNG" width="1000" height="500">
 
 and to complete the analysis, the following table will also be provided:
 
-| ord_alg                              | N_00 | N_  | N_pop | N_01 | N_10 | N_11 | ord_algA | ord_algB | PROP_ | PROP_10 | PROP_11 | PROP_01 |
-|--------------------------------------|------|-----|-------|------|------|------|----------|----------|-------|---------|---------|---------|
-| 1: Narrow, meaning H                 | 1881 | 500 | 2381  | 0    | 0    | 0    | -        | -        | 21,00 | 0       | 0       | 0       |
-| 2: Narrow, meaning P                 | 1881 | 500 | 2381  | 0    | 0    | 0    | -        | -        | 21,00 | 0       | 0       | 0       |
-| 3: Possible, meaning H               | 1881 | 500 | 2381  | 0    | 0    | 0    | -        | -        | 21,00 | 0       | 0       | 0       |
-| 4: All Narrow                        | 1637 | 744 | 2381  | 0    | 0    | 0    | -        | -        | 31,25 | 0       | 0       | 0       |
-| 5: All Narrow VS Possible, meaning H | 1500 | 881 | 2381  | 137  | 381  | 363  | 4        | 3        | 37,00 | 16      | 15      | 6       |
+| ord_alg                      | N_00   | N_  | N_pop  | N_01 | N_10 | N_11 | ord_algA | ord_algB | PROP_   | PROP_10 | PROP_11 | PROP_01 |
+|------------------------------|--------|-----|--------|------|------|------|----------|----------|---------|---------|---------|---------|
+| 1: emergency_room_diagnosis  | 270833 | 380 | 271213 | 0    | 0    | 0    | -        | -        | 14,0111 | 0,0000  | 0,0000  | 0,0000  |
+| 2: hospitalisation_primary   | 271036 | 177 | 271213 | 0    | 0    | 0    | -        | -        | 6,5262  | 0,0000  | 0,0000  | 0,0000  |
+| 3: hospitalisation_secondary | 270917 | 296 | 271213 | 0    | 0    | 0    | -        | -        | 10,9139 | 0,0000  | 0,0000  | 0,0000  |
+| 4: H, all                    | 270784 | 429 | 271213 | 0    | 0    | 0    | -        | -        | 15,8178 | 0,0000  | 0,0000  | 0,0000  |
+| 5: ER    vs H All            | 270539 | 674 | 271213 | 294  | 245  | 135  | 1        | 4        | 24,8513 | 9,0334  | 4,9776  | 10,8401 |
+| 6: H primary vs H secondary  | 270784 | 429 | 271213 | 252  | 133  | 44   | 2        | 3        | 15,8178 | 4,9039  | 1,6223  | 9,2916  |
 
 <br>
 Where:
@@ -111,6 +115,6 @@ Where:
 Subscripts have the following meaning:
 <ul>
 <li> <b>_00</b> : not detected by any algorithm</li>
-<li> <b>_10</b> : detected by the right-hand component</li>
-<li> <b>_01</b> : detected by the left-hand component</li>
+<li> <b>_10</b> : detected by the right-hand member</li>
+<li> <b>_01</b> : detected by the left-hand member</li>
 </ul>
