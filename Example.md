@@ -103,7 +103,7 @@ and to complete the analysis, the following table will also be provided:
 <br>
 Where:
 <ul>
-<li> N correspond the the number of people classified as positive</li>
+<li> **N** correspond the the number of people classified as positive</li>
 <li> PROP correspond to the proportion of people classified as positive</li>
 <li> ord_alg correspond to the order of the algorithm </li>
 </ul>
