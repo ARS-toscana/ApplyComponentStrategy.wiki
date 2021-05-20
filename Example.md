@@ -65,7 +65,7 @@ The function requires 3 main parameters: **Component**, **composite**, and **com
 * The **Component** , are the starting algorithms, so in the example they would be : **Narrow, meaning H**, **Narrow, meaning P** and **Possible, meaning H**. 
 
 * The **composite** are instead pairs of algorithms that we want to compare. 
-If for example we define the list (**Narrow, meaning H**,  **Narrow, meaning P** ) as composite, the function would return the analysis of how many individuals are detected in **Narrow, meaning H**, in **Narrow, meaning P** and in their intersection. 
+If for example we define the list (**Narrow, meaning H**,  **Narrow, meaning P** ) as composite, the function would return the component analysis, returning the number and the proportion of individuals that are detected in **Narrow, meaning H**, in **Narrow, meaning P** and in their intersection. 
 
 * The  **composite_to_be_compared**, on the other hand, are algorithms that are considered together, but of which the function does not return a component analysis. 
 If for example we define the list (**Narrow, meaning H**,  **Narrow, meaning P** ) as composite_to_be_compared, a new algorithm will be created and it will be considered similar to a component, that could be named "All Narrow".
