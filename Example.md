@@ -102,11 +102,11 @@ and to complete the analysis, the following table will also be provided:
 
 <br>
 Where:
-- **N** correspond the the number of people classified as positive
-- **PROP** correspond to the proportion of people classified as positive
-- **ord_alg** correspond to the order of the algorithm 
+* **N** correspond the the number of people classified as positive
+* **PROP** correspond to the proportion of people classified as positive
+* **ord_alg** correspond to the order of the algorithm 
 <br>
 Subscripts have the following meaning:
-- **_00**: not detected as positive by any algorithm
-- **_10**: detected by the right-hand component
-- **_01**: detected by the left-hand component
+* **_00**: not detected as positive by any algorithm
+* **_10**: detected by the right-hand component
+* **_01**: detected by the left-hand component
