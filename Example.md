@@ -11,7 +11,7 @@ As reported in [Structure of input data](https://github.com/ARS-toscana/ApplyCom
 An example is provided:
 
 ### Individual Level Input
-| Narrow, meaning H | Narrow, meaning P | Possible, meaning H | 
+| emergency_room_diagnosis | hospitalisation_primary | hospitalisation_secondary | 
 |-------------------|-------------------|---------------------|
 | 0                 | 0                 | 0                   | 
 | 1                 | 0                 | 0                   | 
@@ -32,22 +32,22 @@ An example is provided:
 In an individual-level input dataset the **unit of observation** is an individual, the value **1** is placed at the algorithm(s) that has identified the subject as positive.
 
 ### Non-individual Level Input
-| Narrow, meaning H | Narrow, meaning P | Possible, meaning H | Person |
-|-------------------|-------------------|---------------------|--------|
-| 0                 | 0                 | 0                   | 1500   |
-| 1                 | 0                 | 0                   | 133    |
-| 0                 | 1                 | 0                   | 137    |
-| 1                 | 1                 | 0                   | 111    |
-| 0                 | 0                 | 1                   | 124    |
-| 1                 | 0                 | 1                   | 124    |
-| 0                 | 1                 | 1                   | 120    |
-| 1                 | 1                 | 1                   | 132    |
+| emergency_room_diagnosis | hospitalisation_primary | hospitalisation_secondary | N      |
+|--------------------------|-------------------------|---------------------------|--------|
+| 0                        | 0                       | 0                         | 270539 |
+| 1                        | 0                       | 0                         | 245    |
+| 1                        | 1                       | 0                         | 78     |
+| 0                        | 1                       | 0                         | 55     |
+| 0                        | 0                       | 1                         | 220    |
+| 1                        | 1                       | 1                         | 25     |
+| 1                        | 0                       | 1                         | 32     |
+| 0                        | 1                       | 1                         | 19     |
 
 
 In an non-individual-level input dataset the **unit of observation** are the algorithms and all the possible intersections between them. Let's proceed by example:
 
 
-The second row has the value **1** placed only at **Narrow, meaning H**, so the value **133**, that is present in column persons, corresponds to the number of individuals classified as positive ONLY by the algorithm **Narrow, meaning H**. **137** in the third line corresponds instead to individuals detected ONLY by **Narrow, meaning P** . The fourth row corresponds to the individuals detected by the intersection **Narrow, meaning H** and **Narrow, meaning P**, and so on.
+The second row has the value **1** placed only at **emergency_room_diagnosis**, so the value **245**, that is present in column N, corresponds to the number of individuals classified as positive ONLY by the algorithm **emergency_room_diagnosis**. **55** in the fourth line corresponds instead to individuals detected ONLY by **hospitalisation_primary** . The third row corresponds to the individuals detected by the intersection **emergency_room_diagnosis** and **hospitalisation_primary**, and so on.
 
 It might be useful to see the data represented in a Venn diagram, as in the following figure:
 
