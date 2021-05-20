@@ -99,3 +99,14 @@ and to complete the analysis, the following table will also be provided:
 | 3: Possible, meaning H               | 1881 | 500 | 2381  | 0    | 0    | 0    | -        | -        | 21,00 | 0       | 0       | 0       |
 | 4: All Narrow                        | 1637 | 744 | 2381  | 0    | 0    | 0    | -        | -        | 31,25 | 0       | 0       | 0       |
 | 5: All Narrow VS Possible, meaning H | 1500 | 881 | 2381  | 137  | 381  | 363  | 4        | 3        | 37,00 | 16      | 15      | 6       |
+
+<br>
+Where:
+- **N** correspond the the number of people classified as positive
+- **PROP** correspond to the proportion of people classified as positive
+- **ord_alg** correspond to the order of the algorithm 
+<br>
+Subscripts have the following meaning:
+- **_00**: not detected as positive by any algorithm
+- **_10**: detected by the right-hand component
+- **_01**: detected by the left-hand component
