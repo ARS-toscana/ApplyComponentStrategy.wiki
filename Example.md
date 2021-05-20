@@ -110,7 +110,7 @@ Where:
 <br>
 Subscripts have the following meaning:
 <ul>
-<li> _00 : not detected as positive by any algorithm</li>
+<li> _00 : not detected by any algorithm</li>
 <li> _10 : detected by the right-hand component</li>
 <li> _01 : detected by the left-hand component</li>
 </ul>
