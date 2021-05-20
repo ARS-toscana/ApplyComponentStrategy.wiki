@@ -103,14 +103,14 @@ and to complete the analysis, the following table will also be provided:
 <br>
 Where:
 <ul>
-<li> **N** correspond the the number of people classified as positive</li>
-<li> PROP correspond to the proportion of people classified as positive</li>
-<li> ord_alg correspond to the order of the algorithm </li>
+<li> <b>N</b> correspond the the number of people classified as positive</li>
+<li> <b>PROP</b> correspond to the proportion of people classified as positive</li>
+<li> <b>ord_alg</b> correspond to the order of the algorithm </li>
 </ul>
 <br>
 Subscripts have the following meaning:
 <ul>
-<li> _00 : not detected by any algorithm</li>
-<li> _10 : detected by the right-hand component</li>
-<li> _01 : detected by the left-hand component</li>
+<li> <b>_00</b> : not detected by any algorithm</li>
+<li> <b>_10</b> : detected by the right-hand component</li>
+<li> <b>_01</b> : detected by the left-hand component</li>
 </ul>
