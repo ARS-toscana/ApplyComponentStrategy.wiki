@@ -6,7 +6,7 @@ The function receives as input a dataset containing information about the number
 ***
 
 ## Input:
-As reported in [Structure of input data](https://github.com/ARS-toscana/ApplyComponentStrategy/wiki/Structure-of-input-data), the inputs can be different. The function can be powered by a table in wich each row corresponds to one individual, or by a table in wich each row corresponds to one or more "sets of the algorithms". 
+As reported in [Structure of input data](https://github.com/ARS-toscana/ApplyComponentStrategy/wiki/Structure-of-input-data), the inputs can be different. The function can be powered by a dataset in which each row corresponds to one individual, or by a datasetin which each row corresponds to one or more combination of algorithms, observed with their occurrences. 
 
 An example is provided:
 
@@ -44,31 +44,30 @@ In an individual-level input dataset the **unit of observation** is an individua
 | 0                        | 1                       | 1                         | 19     |
 
 
-In an non-individual-level input dataset the **unit of observation** are the algorithms and all the possible intersections between them. Let's proceed by example:
+In an non-individual-level input dataset the **unit of observation** are the combination of algorithms. Let's proceed by example:
 
 
-The second row has the value **1** placed only at **emergency_room_diagnosis**, so the value **245**, that is present in column N, corresponds to the number of individuals classified as positive ONLY by the algorithm **emergency_room_diagnosis**. **55** in the fourth line corresponds instead to individuals detected ONLY by **hospitalisation_primary** . The third row corresponds to the individuals detected by the intersection **emergency_room_diagnosis** and **hospitalisation_primary**, and so on.
+The second row has the value **1** placed only at **emergency_room_diagnosis**, so the value **245**, that is present in column N, corresponds to the number of individuals classified as positive ONLY by the algorithm **emergency_room_diagnosis**. **55** in the fourth line corresponds instead to individuals detected ONLY by **hospitalisation_primary**. The third row corresponds to individuals detected by both **emergency_room_diagnosis** and **hospitalisation_primary**, and so on.
 
 It might be useful to see the data represented in a Venn diagram, as in the following figure:
 
 <img src="https://github.com/ARS-toscana/ApplyComponentStrategy/blob/Example/venn_diagramm2.png" width="500" height="500">
 
 
-Therefore algorithm **emergency_room_diagnosis** is decomposed into 4 different rows of the dataset, and the total number of persons detected by **emergency_room_diagnosis** will be equal to:
+Therefore algorithm **emergency_room_diagnosis** is decomposed into 4 different rows of the dataset, and the total number of persons detected by **emergency_room_diagnosis** is equal to:
 245 + 78 + 25 + 32.
 
 ***
 
 ## Component, composite to be created and pairs to be compared:
 
-The function requires 3 main parameters: **Component**, **composite_to_be_created**, and **pairs_to_be_compared**.
-* The **Component** are the starting algorithms, so in the example they would be: **emergency_room_diagnosis**, **hospitalisation_primary** and **hospitalisation_secondary**. 
+The function requires 3 main parameters: **components**, **composites_to_be_created**, and **pairs_to_be_compared**.
+* The **components** are the algorithms included in the input datasets, so in the example they would be: **emergency_room_diagnosis**, **hospitalisation_primary** and **hospitalisation_secondary**. 
 
-* The **composite_to_be_created** are instead algorithms that are considered together, but of which the function does not return a component analysis. 
-If for example we define the list (**hospitalisation_primary**, **hospitalisation_secondary** ) as composite_to_be_compared, a new algorithm will be created and it will be considered similar to a component, that could be named "All hospitalisation".
+* The **composites_to_be_created** are instead algorithms that are generated based on theinput components: for instance, the list (**hospitalisation_primary**, **hospitalisation_secondary**) may be interesting to generate as a composite, and could be labelled "All hospitalisation".
 
-* The **pairs_to_be_compared**, on the other hand, are pairs of algorithms that we want to compare. 
-If for example we define the list (**hospitalisation_primary**, **hospitalisation_secondary**) as composite, the function would return the component analysis, returning the number and the proportion of individuals that are detected in **hospitalisation_primary**, in **hospitalisation_secondary** and in both algorithm. 
+* The **pairs_to_be_compared**, on the other hand, are pairs of algorithms (irsepcetive of whether they are components or composites) that we want to compare. 
+If for example we input the pair (**hospitalisation_primary**, **hospitalisation_secondary**) in **pairs_to_be_compared**, the function returns the component analysis, returning the number and the proportion of individuals that are detected in **hospitalisation_primary** only, in **hospitalisation_secondary** only and in both algorithms. 
 
 
 
@@ -81,9 +80,9 @@ The function returns as output a new table showing the component analysis, and a
 
 Continuing our example, we can define the three main parameters in this form:
 
-*  Component: **emergency_room_diagnosis**, **hospitalisation_primary** and **hospitalisation_secondary**.
+*  components: **emergency_room_diagnosis**, **hospitalisation_primary** and **hospitalisation_secondary**.
 
-* composite_to_be_created: "**H, all**", composed by both hospitalisation_primary and hospitalisation_secondary.
+* composites_to_be_created: "**H, all**", composed by both hospitalisation_primary and hospitalisation_secondary.
                                    
 
 * pairs_to_be_compared: "**ER  vs H All**", where emergency_room_diagnosis are compared with all the hospitalisation ("H, all") and "**H primary vs H secondary**", where hospitalisation_primary is compared with hospitalisation_secondary.
