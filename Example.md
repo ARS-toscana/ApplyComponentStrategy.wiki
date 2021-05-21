@@ -51,7 +51,7 @@ The second row has the value **1** placed only at **emergency_room_diagnosis**, 
 
 It might be useful to see the data represented in a Venn diagram, as in the following figure:
 
-<img src="https://github.com/ARS-toscana/ApplyComponentStrategy/blob/composites_to_be_compared/Apply_example/venn_diagramm2.png" width="500" height="500">
+<img src="https://github.com/ARS-toscana/ApplyComponentStrategy/blob/Example/venn_diagramm2.png" width="500" height="500">
 
 
 Therefore algorithm **emergency_room_diagnosis** is decomposed into 4 different rows of the dataset, and the total number of persons detected by **emergency_room_diagnosis** will be equal to:
