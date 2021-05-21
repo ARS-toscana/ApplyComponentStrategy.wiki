@@ -13,3 +13,6 @@ The input dataset is assumed to contain information for all the members of a pop
 
 ### CreateFigureComponentStrategy
 The input dataset is the final output dataset of the other function. The output dataset can change if strata is present in the parameters.  
+
+
+An instance of the input structure is provided in the [example](https://github.com/ARS-toscana/ApplyComponentStrategy/wiki/Example) section.
