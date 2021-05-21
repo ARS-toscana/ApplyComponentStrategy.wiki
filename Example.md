@@ -107,9 +107,9 @@ and to complete the analysis, the following table will also be provided:
 <br>
 Where:
 <ul>
-<li> <b>N</b> correspond the the number of people classified as positive</li>
-<li> <b>PROP</b> correspond to the proportion of people classified as positive</li>
-<li> <b>ord_alg</b> correspond to the order of the algorithm </li>
+<li> <b>N</b> corresponds the the number of people classified as positive</li>
+<li> <b>PROP</b> corresponds to the proportion of people classified as positive</li>
+<li> <b>ord_alg</b> corresponds to the order of the algorithm </li>
 </ul>
 <br>
 Subscripts have the following meaning:
