@@ -66,7 +66,7 @@ The function requires 3 main parameters: **components**, **composites_to_be_crea
 
 * The **composites_to_be_created** are instead algorithms that are generated based on theinput components: for instance, the list (**hospitalisation_primary**, **hospitalisation_secondary**) may be interesting to generate as a composite, and could be labelled "All hospitalisation".
 
-* The **pairs_to_be_compared**, on the other hand, are pairs of algorithms (irsepcetive of whether they are components or composites) that we want to compare. 
+* The **pairs_to_be_compared**, on the other hand, are pairs of algorithms (irsepcetive of whether they are components or composites_to_be_created) that we want to compare. 
 If for example we input the pair (**hospitalisation_primary**, **hospitalisation_secondary**) in **pairs_to_be_compared**, the function returns the component analysis, returning the number and the proportion of individuals that are detected in **hospitalisation_primary** only, in **hospitalisation_secondary** only and in both algorithms. 
 
 
